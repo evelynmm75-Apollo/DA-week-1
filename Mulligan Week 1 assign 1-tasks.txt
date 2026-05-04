@@ -1,0 +1,148 @@
+>>> pets = 6
+>>> pet_count = 6.0
+>>> print(pet_count)
+6.0
+>>> cats = 4
+>>> dogs = 2
+>>> pets = [4, 2]
+>>> cats_4
+Traceback (most recent call last):
+  File "<python-input-6>", line 1, in <module>
+    cats_4
+NameError: name 'cats_4' is not defined. Did you mean: 'cats'?
+>>> cats_4 =
+  File "<python-input-7>", line 1
+    cats_4 =
+            ^
+SyntaxError: invalid syntax
+>>> cats_4 =
+  File "<python-input-8>", line 1
+    cats_4 =
+            ^
+SyntaxError: invalid syntax
+>>> print(cats > dogs)
+True
+>>> name = "Brody"
+>>> greeting = "Hello, {name}!"
+>>> greeting = f"Hello, {name}!"
+>>> "Hello, Brody!"
+'Hello, Brody!'
+>>> "Hello, Brody!".upper()
+'HELLO, BRODY!'
+>>> "Hello, Brody!".lower()
+'hello, brody!'
+>>> "Hello, Brody!".replace("Brody, "Jack")
+  File "<python-input-16>", line 1
+    "Hello, Brody!".replace("Brody, "Jack")
+                                         ^
+SyntaxError: unterminated string literal (detected at line 1)
+>>> "Hello, Brody!".replace("Brody", "Jack")
+'Hello, Jack!'
+>>> 4 + 2
+6
+>>> 4 - 2
+2
+>>> 4 * 2
+8
+>>> 4 / 2
+2.0
+>>> print(4 % 2)
+0
+>>> print(4 ** 2)
+16
+>>> x = 4
+>>> print ( 4 > 2)
+True
+>>> print (4< 2)
+False
+>>> print(4 == 5)
+False
+>>> print(4 != 7)
+True
+>>> print(x >= 4)
+True
+>>> pint(x <= 4)
+Traceback (most recent call last):
+  File "<python-input-30>", line 1, in <module>
+    pint(x <= 4)
+    ^^^^
+NameError: name 'pint' is not defined. Did you mean: 'print'?
+>>> print(x <= 4)
+True
+>>> print(4 > 1 and 2 > 1)
+True
+>>> print( 4 > 5 or 2 > 1)
+True
+>>> print( 4 == 0)
+False
+>>> pets = ["dogs", "cats", "birds", "fish"]
+>>> print(pets)
+['dogs', 'cats', 'birds', 'fish']
+>>> pet_info = {"name": Shelby, "species": "dog", "age": 7, "is_hyper": True}
+Traceback (most recent call last):
+  File "<python-input-37>", line 1, in <module>
+    pet_info = {"name": Shelby, "species": "dog", "age": 7, "is_hyper": True}
+                        ^^^^^^
+NameError: name 'Shelby' is not defined
+>>> pet_info = {"name": "Shelby", "species": "dog", "age": 7, "is_hyper": True}
+>>> print(pet_info)
+{'name': 'Shelby', 'species': 'dog', 'age': 7, 'is_hyper': True}
+>>> pet_breed = ("German Shepard",)
+>>> message = f"My {pets[0], {pet_info['name']}, is a {pet_info['age']}-year-old {pet_breed[0]}."
+  File "<python-input-41>", line 1
+    message = f"My {pets[0], {pet_info['name']}, is a {pet_info['age']}-year-old {pet_breed[0]}."
+                                                 ^^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+>>> message = f"My {pets[0], {pet_info['name']}, a {pet_info['age']}-year-old {pet_breed[0]}."
+  File "<python-input-42>", line 1
+    message = f"My {pets[0], {pet_info['name']}, a {pet_info['age']}-year-old {pet_breed[0]}."
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+>>> message =f"My {pets[0]}, {pet_info['name']}, is_a {pet_info['age']}-year-old {pet_breed[0]}."
+... >>> 4 / 2
+... 2.0
+... >>> print(4 % 2)
+... 0
+... >>> print(4 ** 2)
+... 16
+... >>> x = 4
+... >>> print ( 4 > 2)
+... True
+... >>> print (4< 2)
+... False
+... >>> print(4 == 5)
+... False
+... >>> print(4 != 7)
+... True
+... >>> print(x >= 4)
+... True
+... >>> pint(x <= 4)
+... Traceback (most recent call last):
+...   File "<python-input-30>", line 1, in <module>
+...     pint(x <= 4)
+...     ^^^^
+... NameError: name 'pint' is not defined. Did you mean: 'print'?
+... >>> print(x <= 4)
+... True
+... >>> print(4 > 1 and 2 > 1)
+... True
+... >>> print( 4 > 5 or 2 > 1)
+... True
+... >>> print( 4 == 0)
+... False
+... >>> pets = ["dogs", "cats", "birds", "fish"]
+... >>> print(pets)
+... ['dogs', 'cats', 'birds', 'fish']
+... >>> pet_info = {"name": Shelby, "species": "dog", "age": 7, "is_hyper": True}
+... Traceback (most recent call last):
+...   File "<python-input-37>", line 1, in <module>
+...     pet_info = {"name": Shelby, "species": "dog", "age": 7, "is_hyper": True}
+...                         ^^^^^^
+... NameError: name 'Shelby' is not defined
+... >>> pet_info = {"name": "Shelby", "species": "dog", "age": 7, "is_hyper": True}
+... >>> print(pet_info)
+... {'name': 'Shelby', 'species': 'dog', 'age': 7, 'is_hyper': True}
+... >>> pet_breed = ("German Shepard",)
+... >>> message = f"My {pets[0], {pet_info['name']}, is a {pet_info['age']}-year-old {pet_breed[0]}."
+...   File "<python-input-41>", line 1
+...     message = f"My {pets[0], {pet_info['name']}, is a {pet_info['age']}-year-old {pet_breed[0]}."
